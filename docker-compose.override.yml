@@ -1,0 +1,41 @@
+services:
+  db:
+    restart: "no"
+    ports:
+      - "5432:5432"
+
+  adminer:
+    restart: "no"
+    ports:
+      - "8080:8080"
+
+  redis:
+    restart: "no"
+    ports:
+      - "6379:6379"
+
+  backend:
+    restart: "no"
+    ports:
+      - "8000:8000"
+    develop:
+      watch:
+        - path: ./backend
+          action: sync
+          target: /app
+          ignore:
+            - ./backend/.venv
+            - .venv
+        - path: ./backend/pyproject.toml
+          action: rebuild
+    volumes:
+      - ./backend/htmlcov:/app/htmlcov
+
+  flower:
+    restart: "no"
+    ports:
+      - "5555:5555"
+
+networks:
+  traefik-public:
+    external: false

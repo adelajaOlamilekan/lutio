@@ -1,0 +1,43 @@
+<mjml>
+  <mj-head>
+    <mj-title>{{ project_name }} Invitation</mj-title>
+    <mj-font name="Ubuntu" href="https://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700" />
+    <mj-attributes>
+      <mj-all font-family="Arial, sans-serif" />
+      <mj-text font-size="16px" color="#555555" line-height="1.5" />
+    </mj-attributes>
+  </mj-head>
+  <mj-body background-color="#fafbfc">
+    <mj-section padding="40px 20px">
+      <mj-column background-color="#ffffff" border-radius="8px" padding="20px">
+        
+        <mj-text align="center" font-size="24px" font-weight="bold" color="#333333">
+          Join {{ project_name }} on Lutio
+        </mj-text>
+
+        <mj-text align="center" padding-top="20px">
+            You have been invited to collaborate on the project <strong>{{ project_name }}</strong>
+            as {% if role[0]|lower in 'aeiou' %}an{% else %}a{% endif %} <strong>{{ role }}</strong>. 
+            Click the button below to accept and get started.
+        </mj-text>
+
+        <mj-button background-color="#009688" color="white" border-radius="8px" font-size="18px" href="{{ invite_url }}" padding="30px 0">
+          Accept Invitation
+        </mj-button>
+
+        <mj-text align="center" font-size="13px" color="#888888">
+          Or copy and paste this link:<br />
+          <a href="{{ invite_url }}" style="color: #009688;">{{ invite_url }}</a>
+        </mj-text>
+
+        <mj-divider border-width="1px" border-color="#eeeeee" padding="20px 0" />
+
+        <mj-text align="center" font-size="12px" color="#999999">
+          This invitation will expire in {{ invite_expires_ttl }} days.<br /><br />
+          If you weren't expecting this invite, you can safely ignore this email.
+        </mj-text>
+        
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

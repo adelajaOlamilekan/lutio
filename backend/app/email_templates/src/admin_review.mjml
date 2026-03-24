@@ -1,0 +1,39 @@
+<mjml>
+  <mj-head>
+    <mj-title>Director Review Notification</mj-title>
+    <mj-attributes>
+      <mj-all font-family="Helvetica, Arial, sans-serif" />
+    </mj-attributes>
+  </mj-head>
+  <mj-body background-color="#f0f2f5">
+    <mj-section padding-top="30px">
+      <mj-column background-color="#ffffff" border-left="8px solid #009688" padding="20px">
+        <mj-text font-size="20px" font-weight="bold" color="#333">
+          High-Level Review Completed
+        </mj-text>
+        <mj-text font-size="16px">
+          Director <strong>{{ director_name }}</strong> has reviewed the document <strong>{{ document_name }}</strong>.
+        </mj-text>
+        
+        <mj-table border="1px solid #eee" cellpadding="10px">
+          <tr style="background-color:#fafafa">
+            <td><strong>Review Code</strong></td>
+            <td>{{ review_code }}</td>
+          </tr>
+          <tr>
+            <td><strong>New Revision</strong></td>
+            <td>{{ new_revision }}</td>
+          </tr>
+          <tr style="background-color:#fafafa">
+            <td><strong>New State</strong></td>
+            <td>{{ new_state }}</td>
+          </tr>
+        </mj-table>
+
+        <mj-text font-size="14px" color="#777" padding-top="20px">
+          The document has been handed over to the target administrator. No further action is required from your side at this time.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
