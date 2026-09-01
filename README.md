@@ -311,7 +311,7 @@ Lutio explores the backend concerns behind controlled enterprise information sys
 
 The central engineering question is not simply **“Where do we store a document?”** It is:
 
-> **How do we preserve the document's identity, history, permissions, and accountability as it moves between people, organizations, and formal review states?**
+**How do we preserve the document's identity, history, permissions, and accountability as it moves between people, organizations, and formal review states?**
 
 ## License
 
